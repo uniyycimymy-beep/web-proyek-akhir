@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tambah Resep - ResepLezat</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dark-mode.css">
+</head>
+<body>
+    <header class="header">...</header>
+    <main class="container">
+        <div class="form-container">
+            <h2>Tambah Resep Baru</h2>
+            <form id="addRecipeForm">
+                <input type="text" id="recipeName" placeholder="Nama Resep" class="form-input" required>
+                <select id="recipeCategory" class="form-input" required>
+                    <option value="">Pilih Kategori</option>
+                    <option value="indonesian">Makanan Indonesia</option>
+                    <!-- kategori lain -->
+                </select>
+                <input type="number" id="recipeTime" placeholder="Waktu (menit)" class="form-input" required>
+                <div id="ingredientsContainer"></div>
+                <button type="button" onclick="addIngredient()" class="btn btn-outline">+ Tambah Bahan</button>
+                <textarea id="recipeSteps" placeholder="Langkah-langkah..." class="form-input" rows="6" required></textarea>
+                <button type="submit" class="btn btn-primary btn-full">Simpan Resep</button>
+            </form>
+        </div>
+    </main>
+    <script src="main.js"></script>
+    <script src="recipes.js"></script>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Resep - ResepLezat</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dark-mode.css">
+</head>
+<body>
+    <header class="header">...</header>
+    <main class="container">
+        <div class="recipe-detail">
+            <div class="recipe-header">
+                <img src="" id="recipeImage" class="recipe-main-image">
+                <div class="recipe-info">
+                    <h1 id="recipeTitle">Loading...</h1>
+                    <div class="recipe-meta-large">
+                        <div><span>⭐ Rating:</span> <span id="recipeRating">-</span></div>
+                        <div><span>⏱️ Waktu:</span> <span id="recipeTime">-</span></div>
+                        <div><span>🍽️ Porsi:</span> <span id="recipeServings">-</span></div>
+                        <div><span>📊 Tingkat:</span> <span id="recipeDifficulty">-</span></div>
+                    </div>
+                    <button id="saveRecipe" class="btn btn-primary">💾 Simpan Resep</button>
+                </div>
+            </div>
+            <section>
+                <h2>📋 Bahan-bahan</h2>
+                <ul id="ingredientsList"></ul>
+            </section>
+            <section>
+                <h2>👩‍🍳 Langkah-langkah</h2>
+                <ol id="stepsList"></ol>
+            </section>
+        </div>
+    </main>
+    <script src="main.js"></script>
+    <script src="recipes.js"></script>
+</body>
+</html>

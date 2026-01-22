@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ResepLezat - Temukan Resep Terbaik</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dark-mode.css">
+</head>
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h2>🍳 ResepLezat</h2>
+            </div>
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link active">Beranda</a>
+                <a href="recipes.html" class="nav-link">Resep</a>
+                <a href="add-recipe.html" class="nav-link">Tambah Resep</a>
+                <div class="auth-buttons">
+                    <a href="auth.html?type=login" class="btn btn-outline">Masuk</a>
+                    <a href="auth.html?type=register" class="btn btn-primary">Daftar</a>
+                </div>
+                <a href="profile.html" class="user-menu hidden">👤 User</a>
+                <button id="darkModeToggle" class="dark-mode-btn">🌙</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <h1>Temukan Resep Lezat Setiap Hari</h1>
+        <p>Jelajahi ribuan resep masakan dari seluruh Indonesia dan dunia.</p>
+        <div class="hero-buttons">
+            <a href="recipes.html" class="btn btn-primary">Jelajahi Resep</a>
+            <a href="auth.html?type=register" class="btn btn-secondary">Daftar Sekarang</a>
+        </div>
+    </section>
+
+    <!-- REKOMENDASI RESEP -->
+    <section class="recommended">
+        <h2>Rekomendasi Resep</h2>
+        <div class="recipes-grid" id="recommendedRecipes"></div>
+    </section>
+
+    <!-- KATEGORI -->
+    <section class="categories">
+        <h2>Kategori Populer</h2>
+        <div class="categories-grid">
+            <div class="category-card" onclick="location.href='recipes.html?category=indonesian'">
+                <div>🍛</div>
+                <h3>Makanan Indonesia</h3>
+            </div>
+            <!-- 4 kategori lainnya -->
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2025 ResepLezat. Semua hak dilindungi.</p>
+        <p>info@reseplezat.com | +62 812 3456 7890</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

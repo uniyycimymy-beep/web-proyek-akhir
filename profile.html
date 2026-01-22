@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil - ResepLezat</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="dark-mode.css">
+</head>
+<body>
+    <header class="header">...</header>
+    <main class="container">
+        <div id="loginRequired" class="hidden">
+            <h3>Anda perlu masuk untuk melihat profil</h3>
+            <a href="auth.html?type=login" class="btn btn-primary">Masuk</a>
+        </div>
+        
+        <div id="profileContent" class="hidden">
+            <div class="profile-header">
+                <div class="avatar-large">👤</div>
+                <div class="profile-info">
+                    <h1 id="profileName">Nama Pengguna</h1>
+                    <p id="profileEmail">email@example.com</p>
+                    <p>Bergabung sejak <span id="joinDate">Jan 2024</span></p>
+                </div>
+            </div>
+            
+            <section>
+                <h2>Resep Saya</h2>
+                <div class="recipes-grid" id="userRecipesGrid"></div>
+                <div id="noUserRecipes" class="hidden">
+                    <p>Belum ada resep</p>
+                    <a href="add-recipe.html" class="btn btn-primary">Tambah Resep</a>
+                </div>
+            </section>
+            
+            <section>
+                <h2>Resep Tersimpan</h2>
+                <div class="recipes-grid" id="profileSavedRecipesGrid"></div>
+                <div id="noProfileSavedRecipes" class="hidden">
+                    <p>Belum ada resep tersimpan</p>
+                </div>
+            </section>
+            
+            <div class="account-actions">
+                <button onclick="editProfile()" class="btn btn-outline">✏️ Edit Profil</button>
+                <button onclick="changePassword()" class="btn btn-outline">🔒 Ubah Password</button>
+                <button onclick="logout()" class="btn btn-danger">🚪 Keluar</button>
+            </div>
+        </div>
+    </main>
+    <script src="main.js"></script>
+    <script src="profile.js"></script>
+</body>
+</html>
